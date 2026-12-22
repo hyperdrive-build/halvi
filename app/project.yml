@@ -19,7 +19,7 @@ options:
   developmentLanguage: en
 packages:
   MoneyKit:
-    url: https://github.com/pjchavarria/moneykit.git
+    url: https://github.com/hyperdrive-build/moneykit.git
     branch: main
 settings:
   base:
